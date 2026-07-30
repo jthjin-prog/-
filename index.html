@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>아가마지 부산 - 산후조리 서비스</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- 로고: 빨간색 적용 -->
+            <div class="text-2xl font-bold text-red-600">아가마지 부산</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#" class="hover:text-red-500">홈</a>
+                <a href="#process" class="hover:text-red-500">서비스 안내</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="relative w-full h-[500px] flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1555212697-194d092e3b8f?auto=format&fit=crop&q=80&w=2000" alt="산후조리 배경" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-red-900/10"></div>
+        <div class="relative z-10 text-center px-6 text-white">
+            <h1 class="text-3xl md:text-4xl font-semibold mb-4 drop-shadow-lg">
+                소중한 당신과 아기를 위한<br>
+                <span class="text-red-500 font-bold">아가마지 부산</span> 산후케어
+            </h1>
+            <p class="text-lg md:text-xl font-light mb-8 drop-shadow-md">전문가와 함께하는 따뜻하고 안전한 산후조리</p>
+            <a href="#process" class="bg-white text-red-600 px-8 py-3 rounded-full font-bold shadow-lg hover:bg-gray-100 transition">서비스 안내 보기</a>
+        </div>
+    </section>
+
+    <section id="process" class="py-16 max-w-6xl mx-auto px-6">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-3">서비스 안내</h2>
+            <p class="text-gray-500">- 신청 및 이용절차 -</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- 단계별 카드 -->
+            <div class="border border-red-200 p-6 rounded-2xl bg-white shadow-sm hover:shadow-md transition text-center">
+                <div class="text-red-500 mb-4 flex justify-center text-4xl">👶</div>
+                <p class="text-red-500 font-bold mb-1">[01]</p>
+                <h3 class="font-bold text-lg">전문 상담</h3>
+            </div>
+            <div class="border border-red-200 p-6 rounded-2xl bg-white shadow-sm hover:shadow-md transition text-center">
+                <div class="text-red-400 mb-4 flex justify-center text-4xl">📅</div>
+                <p class="text-red-500 font-bold mb-1">[02]</p>
+                <h3 class="font-bold text-lg">서비스 예약</h3>
+            </div>
+            <div class="border border-red-200 p-6 rounded-2xl bg-white shadow-sm hover:shadow-md transition text-center">
+                <div class="text-red-400 mb-4 flex justify-center text-4xl">💰</div>
+                <p class="text-red-500 font-bold mb-1">[03]</p>
+                <h3 class="font-bold text-lg">예약금 입금</h3>
+            </div>
+            <div class="border border-red-200 p-6 rounded-2xl bg-white shadow-sm hover:shadow-md transition text-center">
+                <div class="text-red-400 mb-4 flex justify-center text-4xl">📝</div>
+                <p class="text-red-500 font-bold mb-1">[04]</p>
+                <h3 class="font-bold text-lg">파견 요청</h3>
+            </div>
+            <div class="border border-red-200 p-6 rounded-2xl bg-white shadow-sm hover:shadow-md transition text-center">
+                <div class="text-red-400 mb-4 flex justify-center text-4xl">🧸</div>
+                <p class="text-red-500 font-bold mb-1">[05]</p>
+                <h3 class="font-bold text-lg">서비스 제공</h3>
+            </div>
+            <div class="border border-red-200 p-6 rounded-2xl bg-white shadow-sm hover:shadow-md transition text-center">
+                <div class="text-red-400 mb-4 flex justify-center text-4xl">💳</div>
+                <p class="text-red-500 font-bold mb-1">[06]</p>
+                <h3 class="font-bold text-lg">잔액 입금</h3>
+            </div>
+            <div class="border border-red-200 p-6 rounded-2xl bg-white shadow-sm hover:shadow-md transition text-center">
+                <div class="text-red-400 mb-4 flex justify-center text-4xl">✅</div>
+                <p class="text-red-500 font-bold mb-1">[07]</p>
+                <h3 class="font-bold text-lg">서비스 종료</h3>
+            </div>
+            <div class="border border-red-200 p-6 rounded-2xl bg-white shadow-sm hover:shadow-md transition text-center">
+                <div class="text-red-400 mb-4 flex justify-center text-4xl">📊</div>
+                <p class="text-red-500 font-bold mb-1">[08]</p>
+                <h3 class="font-bold text-lg">모니터링</h3>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-100 py-10 text-center text-gray-500">
+        <p>&copy; 2026 아가마지 부산. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
